@@ -1,0 +1,20 @@
+{
+  "foods": [
+    {
+      "id": 1,
+      "name": "Classic Burger",
+      "price": 1200,
+      "image": "assets/images/classic_burger.jpg",
+      "description": "Juicy beef burger with cheese",
+      "category": "burger"
+    },
+    {
+      "id": 2,
+      "name": "Chicken Noodles",
+      "price": 900,
+      "image": "assets/images/chicken_noodles.jpg",
+      "description": "Spicy chicken noodles",
+      "category": "noodles"
+    }
+  ]
+}
